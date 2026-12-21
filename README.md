@@ -1,7 +1,10 @@
 # The Lamplighter's Last Shift
 
-[![Bounty Rank](https://make.fun/badges/alenoathera/best-escape-room-01-run-20261221/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600#leaderboard)
-[![Bounty Reward](https://make.fun/badges/alenoathera/best-escape-room-01-run-20261221/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600#leaderboard)
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/alenoathera/best-escape-room-01-run-20261221/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/alenoathera/best-escape-room-01-run-20261221/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+
+Submitted to the [make.fun Escape Room Bounty](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600).
 
 A single-frame atmospheric escape room set inside a storm-swept lighthouse keeper's cabin. Three distinct locks secure the heavy oak storm door—a rotating brass dial, a 4-digit keypad, and a warded mortise keyhole—all solvable through clues hidden in plain sight.
 
